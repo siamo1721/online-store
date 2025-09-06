@@ -1,0 +1,11 @@
+.button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.button:hover {
+  transform: scale(1.1);
+}
+
+/*# sourceMappingURL=button-icon.css.map */

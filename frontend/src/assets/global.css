@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Rubik", sans-serif;
+  font-size: 20px;
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+#app {
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+h1 {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 24px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 0;
+  }
+}
+
+/*# sourceMappingURL=global.css.map */

@@ -1,0 +1,29 @@
+.header__top {
+  background: #dacabb;
+  height: 50px;
+  position: relative;
+}
+.header__top .header__items {
+  display: flex;
+  justify-content: space-between;
+}
+.header__top .header__logo {
+  cursor: pointer;
+}
+.header__top .header__inner__left {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.header__top .header__inner__left .header__cart {
+  cursor: pointer;
+}
+.header__top .header__inner__left .header__favorite {
+  cursor: pointer;
+}
+.header__top .header__inner__left .header__user-icon {
+  cursor: pointer;
+}
+
+/*# sourceMappingURL=header-styles.css.map */
